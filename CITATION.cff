@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or adapt this workshop template, please cite it as below."
+title: "מהצורך לכלי – תבנית לסדנת Vibe Coding בהוראה (From Need to Tool – a Vibe Coding in Teaching workshop template)"
+type: software
+authors:
+  - given-names: "ענבל"
+    family-names: "צרפתי-ברעד"
+    alias: "Inbal Tsarfati-BarAd"
+    affiliation: "היחידה לקידום איכות ההוראה והלמידה, אוניברסיטת בן-גוריון בנגב"
+  - name: "היחידה לקידום איכות ההוראה והלמידה, אוניברסיטת בן-גוריון בנגב (Ben-Gurion University of the Negev)"
+repository-code: "https://github.com/BGUTeachingCenter/ai-workshop-template"
+license: CC-BY-4.0
+date-released: "2026-12-24"
+keywords:
+  - vibe coding
+  - faculty development
+  - teaching with AI
+  - workshop
+  - higher education
