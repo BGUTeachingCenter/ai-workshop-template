@@ -17,7 +17,7 @@
 | פרק 0 | הקדמה: מה זה וייב קודינג (והסיפור האישי של המנחה) | `content/meeting-0.js` |
 | מפגש 1 | מרעיון פדגוגי לעמוד HTML עובד, והעלאה ל-Moodle | `content/meeting-1.js` |
 | מפגש 2 | מכלי בודד לפרויקט ב-GitHub, עוזר AI ואתר חי (GitHub Pages) | `content/meeting-2.js` |
-| מפגש 3 | קבצים שעובדים בשבילנו: ניתוח בוחן, קובץ הוראות, Skill, תקלות | `content/meeting-live.js` |
+| מפגש 3 | קבצים שעובדים בשבילנו: Skill, קובץ הוראות, שימושים מול Moodle (ניתוח בוחן, הטמעת האתר החי), תקלות | `content/meeting-live.js` |
 
 בסוף מפגש 3 יש הפניה לצעד הבא: **[ערכת עוזר הוראה (course-ai-kit)](https://github.com/BGUTeachingCenter/course-ai-kit)** - קובץ הגדרות ראשוני וכללי לעוזר AI, שכדאי להתאים לקורס תוך כדי עבודה.
 
