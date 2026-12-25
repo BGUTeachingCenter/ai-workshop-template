@@ -6,7 +6,7 @@ import { applyOpen, startGroup } from "../openmap.js";
 const K = {
   user: "wk:currentUser",
   users: "wk:users",
-  config: "wk:config",
+  config: "wk:config:v2", // v2: כל היחידות פתוחות כברירת מחדל (מצב שמור מגרסה קודמת לא נטען)
   groups: "wk:groups",
   admins: "wk:admins",
   progress: (uid) => `wk:progress:${uid}`,

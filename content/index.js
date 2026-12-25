@@ -61,12 +61,8 @@ export function findUnit(unitId) {
   return allUnits.find((u) => u.id === unitId) || null;
 }
 
-// ברירת המחדל של מצב הפתיחה: יחידה ראשונה פתוחה, השאר נעולות.
-// (בשלב 2 האדמין ישלוט בזה; כרגע זה מדגים את חוויית ה-progressive disclosure.)
+// ברירת המחדל של מצב הפתיחה במצב הדגמה (mock): כל היחידות פתוחות, כדי שמי שמציץ/ה בתבנית
+// יוכל/תוכל לראות את כל התוכן. במצב בסיס נתונים (firebase) הכול מתחיל סגור, והמנחה פותח/ת.
 export function defaultOpenUnits() {
-  const open = {};
-  allUnits.forEach((u, i) => {
-    open[u.id] = i < 3; // שלוש הראשונות פתוחות להדגמה
-  });
-  return open;
+  return Object.fromEntries(allUnits.map((u) => [u.id, true]));
 }
