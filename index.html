@@ -5,6 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="סביבת הלמידה של סדנת מהצורך לכלי - Vibe Coding בהוראה" />
     <title>מהצורך לכלי | Vibe Coding בהוראה</title>
+    <!-- Google Tag Manager של האתר הרשמי של התבנית. פועל רק בכתובת הרשמית
+         (bguteachingcenter.github.io/ai-workshop-template), כך שבעותקים הוא לא שולח כלום.
+         בעותק שלך אפשר למחוק את הבלוק הזה, או להחליף את הכתובת והמזהה בשלך. -->
+    <script>
+      (function (w, d, id) {
+        if (w.location.hostname !== "bguteachingcenter.github.io" ||
+            !w.location.pathname.toLowerCase().startsWith("/ai-workshop-template")) return;
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var j = d.createElement("script"); j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + id;
+        d.head.appendChild(j);
+        // מעבר בין עמודים באתר (#/unit/...) - אירוע route_change עם הכתובת, לשימוש ב-GTM.
+        w.addEventListener("hashchange", function () {
+          w.dataLayer.push({ event: "route_change", page_path: w.location.pathname + w.location.hash });
+        });
+      })(window, document, "GTM-57CZ5C2J");
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
