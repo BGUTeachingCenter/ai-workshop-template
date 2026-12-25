@@ -10,7 +10,7 @@ Pedagogical advisers download it and adapt it for their own institution. The per
 - Firebase JS SDK is loaded dynamically from gstatic **only** when `BACKEND = "firebase"`.
 
 ## Structure
-- `index.html` - shell + the **credit footer** (do not remove or alter the credit; see "Credit" below). It also has a Google Tag Manager snippet that runs **only** on the official template site (`bguteachingcenter.github.io/ai-workshop-template`); in a copy it does nothing and may be deleted or replaced with your own ID.
+- `index.html` - shell + the **credit footer** (do not remove or alter the credit; see "Credit" below). It also has a Google Analytics snippet that runs **only** on the official template site (`bguteachingcenter.github.io/ai-workshop-template`); in a copy it does nothing and may be deleted or replaced with your own ID.
 - `styles.css` - all styling. Brand colors in `:root` (`--primary*`, `--accent*`).
 - `app/config.js` - the only place to switch `BACKEND` (`"mock"` | `"firebase"`), `firebaseConfig`, `WORKSHOP_PASSWORD`, `ADMIN_EMAILS`.
 - `app/api.js` - picks `backend/mock.js` (localStorage) or `backend/firebase.js`. Both export the **same interface** (`auth`, `data`); keep them in sync if you change one.
